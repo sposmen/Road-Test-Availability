@@ -1,0 +1,5 @@
+manualTests.mjs
+
+node_modules
+.idea
+.env
